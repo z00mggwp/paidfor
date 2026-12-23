@@ -128,7 +128,7 @@ namespace PaidFor
                 lines.Children.Add(Entry(item, buttons));
             }
             lines.Children.Add(Rule());
-            var total = Text(Words.Total(items), 17, items.Any(i => i.Slow) ? Red : Ink, true);
+            var total = Text(Words.Total(items), 16, items.Any(i => i.Slow) ? Red : Ink, true);
             total.LineHeight = 24;
             lines.Children.Add(total);
             lines.Children.Add(Barcode());
