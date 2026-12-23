@@ -11,6 +11,13 @@ paidfor prints the receipt for your PC: what each part can do, and what you real
 
 <img src="docs/window.png" width="540" alt="A receipt: the screen runs at 60 of 165 Hz, the memory at 2133 of 3600 MT/s, and the disk at 3.9 of 7.9 GB/s">
 
+With [Scoop](https://scoop.sh):
+
+```
+scoop bucket add z00 https://github.com/z00mggwp/scoop-bucket
+scoop install z00/paidfor
+```
+
 ## What it finds
 
 | Part | What goes wrong |
